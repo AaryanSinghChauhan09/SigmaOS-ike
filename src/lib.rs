@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-ike: ike component model.
 //!
 //! Real implementation: ike_items, events, validation, deterministic storage.
