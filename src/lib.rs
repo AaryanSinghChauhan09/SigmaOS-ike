@@ -1,5 +1,9 @@
 //! SigmaOS-ike — backend-dispatch library.
+//!
+//! Plus an IKE/IPsec model: ipsec.conf parser (braced + braceless
+//! conn sections), IKE/ESP proposal suites, weak-cipher validation.
 #![forbid(unsafe_code)]
+pub mod ike;
 use std::ffi::OsString;
 use std::path::PathBuf;
 use std::process::{Command, ExitStatus};
