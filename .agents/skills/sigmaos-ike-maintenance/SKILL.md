@@ -1,6 +1,6 @@
 ---
 name: sigmaos-ike-maintenance
-description: Maintain SigmaOS-ike (system): IKE
+description: "Maintain SigmaOS-ike (system): IKE"
 ---
 
 # SigmaOS-ike Maintenance & Parity Skill
