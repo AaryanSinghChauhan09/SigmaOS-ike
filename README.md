@@ -1,6 +1,6 @@
 # SigmaOS-ike
 
-- **Description:** IKE
+- **Description:** IKE/IPsec model — ipsec.conf conn sections, proposal strings
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~526 non-empty LOC
 - **Tests:** `tests/` present
