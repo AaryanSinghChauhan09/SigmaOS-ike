@@ -3,7 +3,7 @@ name = "SigmaOS-ike"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "IKE"
+description = "IKE/IPsec model — ipsec.conf conn sections, proposal strings"
 upstream = []
 
 [contract]
