@@ -7,7 +7,7 @@ description = "IKE/IPsec model — ipsec.conf conn sections, proposal strings"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-ike"]
 depends_on = []
 
 [maturity]
