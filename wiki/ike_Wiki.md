@@ -4,7 +4,7 @@ IKE
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-ike`
 - **Maturity:** Implemented
 - **Language:** rust
 
