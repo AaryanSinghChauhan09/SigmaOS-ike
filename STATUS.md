@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** IKE
+- **Description:** IKE/IPsec model — ipsec.conf conn sections, proposal strings
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-ike` · Version `0.1.0` · Kind `networking` · Category `Networking`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
