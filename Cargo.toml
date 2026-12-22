@@ -3,7 +3,7 @@ name = "SigmaOS-ike"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS ike component - networking"
+description = "IKE/IPsec model — ipsec.conf conn sections, proposal strings"
 
 [lib]
 name = "ike"
